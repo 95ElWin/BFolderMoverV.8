@@ -1,0 +1,15 @@
+{
+  "Server": {
+    "SharedDataRoot": "\\\\10.40.7.58\\SharedData"
+  },
+  "Kassalar": {
+    "Kassa01": {
+      "Type": "TEST_REMOTE",
+      "DebugPath": "\\\\10.40.7.58\\C\\debug"
+    },
+    "Kassa02": {
+      "Type": "REAL",
+      "DebugPath": "\\\\192.168.1.102\\C$\\Debug"
+    }
+  }
+}
